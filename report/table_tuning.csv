@@ -1,6 +1,6 @@
 model,chosen,val_macro_f1
 Persistence,none,0.8699
 VIX rule,"lo=20, hi=35",0.7378
-LR,C=0.1,0.8939
-RF,"max_depth=3, min_samples_leaf=1",0.8699
-MLP,"hidden=(32,), weight_decay=0.0, epochs=50",0.8699
+LR,C=0.1,0.9119
+RF,"max_depth=None, min_samples_leaf=1",0.8194
+MLP,"hidden=(32,), weight_decay=0.01, epochs=50",0.8612
