@@ -1,0 +1,10 @@
+model,vs,metric,diff,lo,hi
+LR,Persistence,macro_f1,-0.056,-0.316,0.221
+LR,VIX rule,trans_recall,-0.42,-0.727,-0.143
+LR,VIX rule,false_alarm,-0.139,-0.221,-0.069
+RF,Persistence,macro_f1,0.045,0.0,0.301
+RF,VIX rule,trans_recall,-0.42,-0.727,-0.143
+RF,VIX rule,false_alarm,-0.139,-0.221,-0.069
+MLP,Persistence,macro_f1,-0.063,-0.324,0.125
+MLP,VIX rule,trans_recall,-0.42,-0.727,-0.143
+MLP,VIX rule,false_alarm,-0.139,-0.221,-0.069
